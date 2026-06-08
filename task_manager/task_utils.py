@@ -1,7 +1,7 @@
 from datetime import datetime
 
 # Import validation functions
-from validation import validate_task_title
+from .validation import validate_task_title
 
 # Define tasks list
 tasks = []
