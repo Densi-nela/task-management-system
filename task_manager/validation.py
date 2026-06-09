@@ -28,7 +28,7 @@ def validate_task_description(description):
 
 def validate_due_date(due_date):
     try:
-        datetime.strptime(due_date, "%Y-%m-%d")
-        return True, "Valid date"
+       datetime.strptime(due_date, "%Y-%m-%d")
+       return True
     except ValueError:
-        return False, "Due date must be in YYYY-MM-DD format"
+        return False
